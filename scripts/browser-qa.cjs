@@ -51,6 +51,7 @@ async function run() {
     for (const width of [390, 1440]) {
       for (const colorScheme of ['light', 'dark']) {
         const page = await browser.newPage({ viewport: { width, height: 900 }, colorScheme });
+        await page.addInitScript(theme => localStorage.setItem('isDarkMode', theme), colorScheme);
         for (const route of routes) {
           const name = route.slice(1) || 'home';
           try {
