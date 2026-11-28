@@ -16,3 +16,9 @@
 .hs-page .hs-choice:has(input:checked) { border-color:var(--hs-accent)!important; background:var(--hs-field); }
 .hs-page .hs-choice input { flex-shrink:0; }
 @media(max-width:600px){ .hs-page h1 { overflow-wrap:normal; } .hs-page .hs-dark,.hs-page .hs-lime { border-radius:16px!important; } }
+
+.hs-page .hs-interest { min-height:44px; transition:background .15s,border-color .15s; }
+.hs-page .hs-interest input { appearance:auto; accent-color:#456900; width:16px; height:16px; flex-shrink:0; margin:0; }
+.hs-page .hs-interest:has(input:checked) { background:#91f500; color:#101710; border-color:#91f500!important; }
+.hs-page .hs-interest:hover { border-color:var(--hs-accent)!important; }
+.hs-page .hs-interest:focus-within { outline:2px solid var(--hs-accent); outline-offset:3px; }
