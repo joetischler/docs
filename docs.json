@@ -26,13 +26,11 @@
     "light": "/logo/modular-light.svg",
     "dark": "/logo/modular-dark.svg"
   },
-  "description": "Healthstack — Invest. Build. Transform.",
+  "description": "Healthstack — An operating and investment firm for the AI-native economy.",
   "seo": {
     "metatags": {
       "og:site_name": "Healthstack",
-      "og:image": "https://healthstack.co/healthstack-icon.svg",
-      "twitter:card": "summary",
-      "twitter:image": "https://healthstack.co/healthstack-icon.svg"
+      "twitter:card": "summary"
     }
   }
 }
