@@ -4,8 +4,8 @@ description: Capital grounded in operating experience.
 mode: custom
 ---
 
-<div style={{maxWidth:"1100px",margin:"auto",padding:"48px 24px"}}>
-  <p style={{color:"#78B800",fontWeight:800,letterSpacing:".14em"}}>HEALTHSTACK / VENTURES</p>
+<div className="hs-page" style={{maxWidth:"1180px",margin:"auto",padding:"48px 24px"}}>
+  <p className="hs-kicker" style={{fontWeight:800,letterSpacing:".14em"}}>HEALTHSTACK / VENTURES</p>
   <h1 style={{fontSize:"clamp(48px,8vw,88px)",lineHeight:1,letterSpacing:"-.06em"}}>We don't just invest. We build.</h1>
   <p style={{fontSize:"24px",maxWidth:"800px"}}>Two decades of founding, operating and investing across healthcare, technology and consumer brands. From ideation to $150M ARR.</p>
   {[
@@ -13,7 +13,7 @@ mode: custom
     ["Build","We create and scale companies, from initial product concepts to enterprise platforms and consumer brands."],
     ["Acquire","We are open to majority and controlling ownership opportunities where hands-on operating expertise and AI-native transformation can create lasting value."]
   ].map(v=><div key={v[0]} style={{borderTop:"1px solid #8885",padding:"36px 0"}}><h2 style={{fontSize:"42px"}}>{v[0]}.</h2><p style={{fontSize:"20px",maxWidth:"760px"}}>{v[1]}</p></div>)}
-  <div style={{background:"#101210",color:"#fff",borderRadius:"20px",padding:"32px"}}>
+  <div className="hs-dark" style={{background:"#101210",color:"#fff",borderRadius:"20px",padding:"32px"}}>
     <p style={{color:"#91F500",fontWeight:700}}>OUR TRACK RECORD</p>
     <h2 style={{color:"#fff",fontSize:"36px"}}>Built on experience. Backed by conviction.</h2>
     <p>Companies our team has founded, built, led or invested in.</p>
@@ -22,4 +22,5 @@ mode: custom
   <h2 style={{fontSize:"36px",marginTop:"48px"}}>Flexible by design.</h2>
   <p style={{fontSize:"20px"}}>From strategic engagements to controlling investments, we structure partnerships around the needs of the business and the opportunity to create value.</p>
   <a href="/services">Explore AI Factory services →</a>
+  <div style={{marginTop:"32px"}}><a className="hs-button" href="/contact">Partner with us →</a></div>
 </div>
