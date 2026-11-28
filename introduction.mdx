@@ -1,12 +1,36 @@
 ---
-title: Healthstack
-description: "The official home of Healthstack."
+title: Healthstack Ventures
+description: "Backing the next generation of healthcare systems."
 mode: custom
 ---
 
-<div style={{display:"flex",flexDirection:"column",alignItems:"center",justifyContent:"center",minHeight:"65vh",padding:"48px 24px",gap:"32px"}}>
-  <img src="/healthstack-icon.svg" alt="Healthstack icon" style={{width:"112px",height:"112px",objectFit:"contain",aspectRatio:"1 / 1"}} />
-  <img className="block dark:hidden" src="/logo/healthstack-light.svg" alt="Healthstack" style={{width:"100%",maxWidth:"640px",height:"auto",objectFit:"contain"}} />
-  <img className="hidden dark:block" src="/logo/healthstack-dark.svg" alt="Healthstack" style={{width:"100%",maxWidth:"640px",height:"auto",objectFit:"contain"}} />
-  <p style={{fontSize:"18px",opacity:0.65}}>Coming soon.</p>
+<div style={{maxWidth:"1120px",margin:"0 auto",padding:"32px 24px 72px"}}>
+  <div style={{display:"flex",alignItems:"center",gap:"12px",marginBottom:"72px"}}>
+    <img src="/healthstack-icon.svg" alt="" style={{width:"48px",height:"48px",objectFit:"contain"}} />
+    <span style={{fontSize:"13px",fontWeight:700,letterSpacing:"0.16em"}}>VENTURES</span>
+  </div>
+  <div style={{maxWidth:"960px",paddingBottom:"64px"}}>
+    <div style={{fontSize:"12px",fontWeight:700,letterSpacing:"0.16em",color:"#78B800"}}>HEALTHCARE / TECHNOLOGY / VENTURES</div>
+    <h1 style={{fontSize:"clamp(44px,8vw,96px)",lineHeight:1.02,letterSpacing:"-0.055em",fontWeight:800,margin:"24px 0"}}>Backing the next generation of healthcare systems.</h1>
+    <p style={{fontSize:"clamp(18px,2.4vw,24px)",lineHeight:1.5,maxWidth:"680px",opacity:0.8}}>A venture platform focused on the technology, infrastructure and systems that make better healthcare possible.</p>
+    <a href="#the-stack" style={{display:"inline-block",background:"#91F500",color:"#080808",padding:"14px 24px",borderRadius:"999px",fontWeight:700,marginTop:"24px"}}>Explore the stack ↓</a>
+  </div>
+  <div id="the-stack" style={{borderTop:"1px solid #8885",paddingTop:"48px"}}>
+    <div style={{fontSize:"12px",letterSpacing:"0.16em",fontWeight:700}}>01 / OUR FOCUS</div>
+    <h2 style={{fontSize:"clamp(32px,5vw,56px)",letterSpacing:"-0.04em",lineHeight:1.1,margin:"20px 0"}}>Healthcare is a stack.</h2>
+    <p style={{fontSize:"19px",maxWidth:"680px",opacity:0.8}}>We see opportunity across the connected layers of healthcare, where better tools and stronger systems can compound value.</p>
+    <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(220px,1fr))",gap:"12px",marginTop:"32px"}}>
+      {["Care delivery","Infrastructure","Data & AI","Operations"].map((name,i)=><div key={name} style={{border:"1px solid #8885",borderRadius:"20px",padding:"24px",minHeight:"140px"}}><div style={{fontSize:"13px",color:"#78B800",fontWeight:700}}>0{i+1}</div><h3 style={{fontSize:"25px",lineHeight:1.15,marginTop:"28px"}}>{name}</h3></div>)}
+    </div>
+  </div>
+  <div style={{marginTop:"72px",borderRadius:"24px",background:"#91F500",color:"#080808",padding:"clamp(24px,5vw,56px)"}}>
+    <div style={{fontSize:"12px",fontWeight:700,letterSpacing:"0.16em"}}>02 / OUR PERSPECTIVE</div>
+    <h2 style={{fontSize:"clamp(32px,5vw,56px)",lineHeight:1.08,letterSpacing:"-0.04em",margin:"20px 0"}}>Build for the system, not just the symptom.</h2>
+    <p style={{fontSize:"19px",maxWidth:"680px"}}>Better healthcare starts with better foundations. We believe connected platforms, useful data and thoughtful technology can create lasting value.</p>
+  </div>
+  <div style={{borderTop:"1px solid #8885",marginTop:"72px",paddingTop:"28px"}}>
+    <img className="block dark:hidden" src="/logo/healthstack-light.svg" alt="Healthstack" style={{width:"180px",height:"auto"}} />
+    <img className="hidden dark:block" src="/logo/healthstack-dark.svg" alt="Healthstack" style={{width:"180px",height:"auto"}} />
+    <p style={{fontSize:"13px",opacity:0.65}}>Healthstack Ventures</p>
+  </div>
 </div>
