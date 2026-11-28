@@ -13,17 +13,19 @@ mode: custom
     <input type="hidden" name="_template" value="table" />
     <input type="hidden" name="_next" value="https://healthstack.co/contact" />
     <input type="text" name="_honey" style={{display:"none"}} tabIndex={-1} autoComplete="off" />
+    <fieldset style={{border:0,padding:0,margin:0}}>
+      <legend style={{fontSize:"20px",fontWeight:750,marginBottom:"8px"}}>What are you interested in?</legend>
+      <p className="hs-muted">Select all that apply.</p>
+      <div style={{display:"flex",flexWrap:"wrap",gap:"10px"}}>
+        {["AI Factory","Capital Investment","Autonomous Sales Engineering","Software Factory","Forward-Deployed Engineering","Acquisitions","Strategic Partnerships","Company Building","Something Else"].map(v=><label key={v} className="hs-interest" style={{position:"relative",display:"inline-flex",alignItems:"center",gap:"8px",border:"1px solid var(--hs-line)",borderRadius:"999px",padding:"12px 18px",cursor:"pointer",fontWeight:600}}><input type="checkbox" name={v} value="Interested" /><span>{v}</span></label>)}
+      </div>
+    </fieldset>
     {[
       ["Name","name","text"],
       ["Work email","email","email"],
       ["Company (optional)","company","text"]
     ].map(v=><label key={v[1]} style={{display:"grid",gap:"6px",fontWeight:600}}>{v[0]}<input name={v[1]} type={v[2]} required={v[1]!=="company"} style={{border:"1px solid #8888",borderRadius:"8px",padding:"12px",background:"transparent",color:"inherit"}} /></label>)}
-    <fieldset style={{border:0,padding:0,margin:0}}>
-      <legend style={{fontWeight:700,marginBottom:"12px"}}>What are you interested in? (Select all that apply)</legend>
-      <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(210px,1fr))",gap:"8px"}}>
-        {["AI Factory","Autonomous Sales Engineering","Software Factory","Forward-Deployed Engineering","Capital Investment","Acquisition or Strategic Partnership","Company Building","Something Else"].map(v=><label className="hs-choice" key={v} style={{display:"flex",alignItems:"center",gap:"10px",border:"1px solid #8888",borderRadius:"12px",padding:"12px",cursor:"pointer"}}><input type="checkbox" name={v} value="Interested" style={{accentColor:"#78B800",width:"18px",height:"18px"}} />{v}</label>)}
-      </div>
-    </fieldset>
+
     <label style={{display:"grid",gap:"6px",fontWeight:600}}>Anything else? (Optional)<textarea name="message" rows={4} style={{border:"1px solid #8888",borderRadius:"8px",padding:"12px",background:"transparent",color:"inherit"}} /></label>
     <button className="hs-button" type="submit" style={{background:"#91F500",color:"#080808",borderRadius:"999px",padding:"14px 24px",fontWeight:800,cursor:"pointer"}}>Let’s connect →</button>
   </form>
