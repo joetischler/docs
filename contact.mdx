@@ -13,8 +13,8 @@ mode: custom
     <input type="hidden" name="_template" value="table" />
     <input type="hidden" name="_next" value="https://healthstack.co/contact" />
     <input type="text" name="_honey" style={{display:"none"}} tabIndex={-1} autoComplete="off" />
-    <fieldset style={{border:0,padding:0,margin:0}}>
-      <legend style={{fontSize:"20px",fontWeight:750,marginBottom:"8px"}}>What are you interested in?</legend>
+    <div role="group" aria-label="What are you interested in?" style={{margin:"0 0 12px"}}>
+      <h2 style={{fontSize:"20px",fontWeight:750,marginBottom:"8px"}}>What are you interested in?</h2>
       <p className="hs-muted">Select all that apply.</p>
       <div style={{display:"flex",flexWrap:"wrap",gap:"10px"}}>
         <label className="hs-interest" style={{display:"inline-flex",alignItems:"center",gap:"8px",border:"1px solid currentColor",borderRadius:"999px",padding:"12px 18px",cursor:"pointer"}}><input type="checkbox" name="AI Factory" value="Interested" />AI Factory</label>
@@ -27,7 +27,7 @@ mode: custom
         <label className="hs-interest" style={{display:"inline-flex",alignItems:"center",gap:"8px",border:"1px solid currentColor",borderRadius:"999px",padding:"12px 18px",cursor:"pointer"}}><input type="checkbox" name="Company Building" value="Interested" />Company Building</label>
         <label className="hs-interest" style={{display:"inline-flex",alignItems:"center",gap:"8px",border:"1px solid currentColor",borderRadius:"999px",padding:"12px 18px",cursor:"pointer"}}><input type="checkbox" name="Something Else" value="Interested" />Something Else</label>
       </div>
-    </fieldset>
+    </div>
     {[
       ["Name","name","text"],
       ["Work email","email","email"],
