@@ -1,0 +1,37 @@
+name: Brand asset exports
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - 'logo/**'
+      - 'brand/assets/**'
+      - '.github/workflows/brand-assets.yml'
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+permissions:
+  contents: read
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install SVG renderer
+        run: sudo apt-get update && sudo apt-get install -y librsvg2-bin
+      - name: Export PNG assets
+        run: |
+          mkdir -p exports
+          for file in brand/assets/*.svg; do
+            rsvg-convert "$file" -o "exports/$(basename "$file" .svg).png"
+          done
+          for size in 16 32 64 128 512; do
+            rsvg-convert -w "$size" -h "$size" logo/modular-icon.svg -o "exports/icon-$size.png"
+          done
+          for mode in light dark; do
+            rsvg-convert -w 1440 logo/modular-$mode.svg -o "exports/wordmark-$mode.png"
+          done
+          rsvg-convert -w 1200 -h 630 brand/assets/social-preview.svg -o exports/social-preview.png
+      - uses: actions/upload-artifact@v4
+        with:
+          name: healthstack-brand-assets
+          path: exports/

@@ -6,21 +6,30 @@ mode: custom
 
 <div className="hs-page" style={{maxWidth:"1180px",margin:"auto",padding:"48px 24px"}}>
   <p className="hs-kicker" style={{fontWeight:800,letterSpacing:".14em"}}>HEALTHSTACK / SERVICES</p>
-  <h1 style={{fontSize:"clamp(48px,8vw,88px)",lineHeight:1,letterSpacing:"-.06em"}}>Turn on your AI Factory.</h1>
-  <p style={{fontSize:"24px",maxWidth:"760px"}}>We reengineer how companies sell, build and deliver. One intelligent operating system, built around your product and your business.</p>
+  <h1 style={{fontSize:"clamp(48px,8vw,88px)",lineHeight:1,letterSpacing:"-.06em"}}>Rebuild your operating model.</h1>
+  <p style={{fontSize:"24px",maxWidth:"760px"}}>An AI Factory is our approach to redesigning how companies sell, build and deliver: integrating specialized agents, existing systems, documented workflows and human accountability.</p>
   {[
-    ["01 / SELL","Sell what works. Not what might.","Autonomous sales engineering turns customer intent into working, validated product experiences. Replace weeks of scoping and internal negotiation with specialized agents that understand your product, constraints and deployment patterns.","Target: a working proof of capability in 24 hours and a 90-day deal cycle instead of six months."],
-    ["02 / BUILD","Everyone ships.","Rebuild the SDLC around agent-native pipelines, parallel execution, automated validation and continuous delivery. Equip teams beyond engineering to contribute through governed pull requests.","Reported case study: 50% lower product and engineering headcount, twice the total output in 90 days."],
+    ["01 / SELL","Sell what works. Not what might.","Autonomous sales engineering turns customer intent into working, validated product experiences. Use specialized agents to scope against your product, constraints and deployment patterns.","Illustrative target: a validated proof of capability in 24 hours and a shorter enterprise sales cycle."],
+    ["02 / BUILD","Everyone ships.","Rebuild the SDLC around agent-native pipelines, parallel execution, automated validation and continuous delivery. Equip teams beyond engineering to contribute through governed pull requests.","Measure total output, quality and output per employee against the baseline."],
     ["03 / DELIVER","Scale delivery, not headcount.","Build and scale forward-deployed engineering functions. Codify implementation SOPs and orchestrate agents for configuration, integration, testing, migration and deployment. FDE leads own customer outcomes and exceptions.","Reduce implementation friction, manual handoffs and delivery risk."]
-  ].map(v=><div key={v[0]} style={{borderTop:"1px solid #8885",padding:"48px 0"}}><p className="hs-kicker" style={{fontWeight:700}}>{v[0]}</p><h2 style={{fontSize:"clamp(32px,5vw,56px)",letterSpacing:"-.04em"}}>{v[1]}</h2><p style={{fontSize:"20px",maxWidth:"800px"}}>{v[2]}</p><p style={{background:"#91F500",color:"#080808",borderRadius:"12px",padding:"20px",fontWeight:700}}>{v[3]}</p></div>)}
-  <div className="hs-dark" style={{background:"#101210",color:"#fff",borderRadius:"24px",padding:"32px"}}>
+  ].map(v=><div key={v[0]} style={{borderTop:"1px solid #8885",padding:"48px 0"}}><p className="hs-kicker" style={{fontWeight:700}}>{v[0]}</p><h2 style={{fontSize:"clamp(32px,5vw,56px)",letterSpacing:"-.04em"}}>{v[1]}</h2><p style={{fontSize:"20px",maxWidth:"800px"}}>{v[2]}</p><p style={{background:"#91F500",color:"#080808",borderRadius:"4px",padding:"20px",fontWeight:700}}>{v[3]}</p></div>)}
+  <div className="hs-dark" style={{background:"#101010",color:"#fff",borderRadius:"24px",padding:"32px"}}>
     <h2 style={{color:"#fff",fontSize:"40px"}}>One operating system.</h2>
-    {["Business outcomes","Sales · Engineering · Delivery · Support","Specialized agents and on-demand swarms","Orchestration · Validation · Approvals","Product intelligence · SOPs · Policies","Existing applications · APIs · Data"].map((v,i)=><div key={v} style={{background:i===3?"#91F500":"#252925",color:i===3?"#080808":"#fff",padding:"18px",borderRadius:"8px",margin:"8px 0",fontWeight:700}}>{v}</div>)}
+    {["Business outcomes","Sales · Engineering · Delivery · Support","Specialized agents and on-demand swarms","Orchestration · Validation · Approvals","Product intelligence · SOPs · Policies","Existing applications · APIs · Data"].map((v,i)=><div key={v} style={{background:i===3?"#91F500":"#262626",color:i===3?"#080808":"#fff",padding:"18px",borderRadius:"4px",margin:"8px 0",fontWeight:700}}>{v}</div>)}
     <p>Governance, security, observability and human accountability across every layer.</p>
   </div>
+  <section style={{padding:"48px 0",borderBottom:"1px solid var(--hs-line)"}}>
+    <p className="hs-kicker">HOW WE WORK</p>
+    <h2 style={{fontSize:"40px"}}>From workflow to working system.</h2>
+    <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(220px,1fr))",gap:"24px"}}>
+      <div><h3>01. Baseline</h3><p>Measure cycle time, quality, cost and customer outcomes. Identify bottlenecks and establish ownership.</p></div>
+      <div><h3>02. Deploy</h3><p>Codify workflows, connect systems and introduce specialized agents. Define who approves changes, how exceptions escalate and when to roll back.</p></div>
+      <div><h3>03. Scale</h3><p>Evaluate results against the baseline, resolve exceptions and expand proven workflows.</p></div>
+    </div>
+  </section>
   <h2 style={{fontSize:"40px",marginTop:"48px"}}>Executive transformation</h2>
   <p>We partner directly with leadership to rethink organizational design, change management, operating economics and the way teams execute. Our engagements combine hands-on deployment with executive decision-making.</p>
-  <p className="hs-muted" style={{fontSize:"13px"}}>Targets are illustrative, not guarantees. Historical results are reported outcomes from a specific transformation.</p>
+  <p className="hs-muted" style={{fontSize:"13px"}}>Targets are illustrative, not guarantees.</p>
   <a href="/ventures">Explore our investment and ownership approach →</a>
   <div style={{marginTop:"32px"}}><a className="hs-button" href="/contact">Partner with us →</a></div>
 </div>
