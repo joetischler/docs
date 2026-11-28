@@ -13,7 +13,9 @@
       {
         "group": "Healthstack",
         "pages": [
-          "introduction"
+          "introduction",
+          "services",
+          "ventures"
         ]
       }
     ]
@@ -22,7 +24,7 @@
     "light": "/logo/healthstack-light.svg",
     "dark": "/logo/healthstack-dark.svg"
   },
-  "description": "Healthstack — official website.",
+  "description": "Healthstack — Invest. Build. Transform.",
   "seo": {
     "metatags": {
       "og:site_name": "Healthstack",
