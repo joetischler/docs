@@ -1,0 +1,18 @@
+/* Healthstack marketing design system */
+.hs-page { --hs-ink:#151715; --hs-muted:#505750; --hs-accent:#456900; --hs-line:#d9ded8; --hs-field:#f7f8f6; color:var(--hs-ink); font-family:inherit; }
+.dark .hs-page { --hs-ink:#f5f7f4; --hs-muted:#b9c2b8; --hs-accent:#a3ff00; --hs-line:#3b443b; --hs-field:#181c18; }
+.hs-page h1,.hs-page h2,.hs-page h3,.hs-page p,.hs-page label,.hs-page legend { color:inherit; }
+.hs-page h1,.hs-page h2,.hs-page h3 { font-weight:750; margin:0 0 20px; }
+.hs-page p { line-height:1.65; margin:0 0 20px; }
+.hs-page .hs-kicker { color:var(--hs-accent); font-size:12px; font-weight:750; letter-spacing:.13em; }
+.hs-page .hs-muted { color:var(--hs-muted); font-size:13px; }
+.hs-page .hs-dark { color:#f5f7f4; --hs-accent:#a3ff00; --hs-muted:#b9c2b8; }
+.hs-page .hs-lime { color:#101710; --hs-muted:#25351b; }
+.hs-page .hs-button { display:inline-flex; align-items:center; justify-content:center; background:#91f500; color:#101710; border:0; border-radius:999px; padding:14px 24px; font-weight:750; text-decoration:none; min-height:48px; cursor:pointer; }
+.hs-page .hs-button:hover { background:#a7ff28; color:#101710; }
+.hs-page a:focus-visible,.hs-page button:focus-visible,.hs-page input:focus-visible,.hs-page textarea:focus-visible { outline:2px solid var(--hs-accent); outline-offset:3px; }
+.hs-page input:not([type=checkbox]):not([type=hidden]),.hs-page textarea { background:var(--hs-field); color:var(--hs-ink); border:1px solid var(--hs-line); border-radius:10px; width:100%; font:inherit; }
+.hs-page .hs-choice { border:1px solid var(--hs-line); min-height:48px; font-size:14px; }
+.hs-page .hs-choice:has(input:checked) { border-color:var(--hs-accent)!important; background:var(--hs-field); }
+.hs-page .hs-choice input { flex-shrink:0; }
+@media(max-width:600px){ .hs-page h1 { overflow-wrap:normal; } .hs-page .hs-dark,.hs-page .hs-lime { border-radius:16px!important; } }
