@@ -41,3 +41,10 @@
 .hs-page .hs-hero .hs-button,.hs-page .hs-hero .hs-secondary { max-width:100%; margin-right:12px; white-space:normal; }
 .hs-page .hs-lime a:focus-visible { outline-color:#080808; }
 @media(max-width:480px){ .hs-page .hs-hero h1 { font-size:clamp(34px,10vw,48px)!important; } .hs-page .hs-hero { gap:20px; } }
+
+/* Primary brand hero */
+.hs-page .hs-brand-hero { margin-bottom:32px; --hs-line:#666; }
+.hs-page .hs-brand-hero .hs-secondary { color:#fff; border-color:#666; }
+.hs-page .hs-brand-hero .hs-kicker { color:#91f500; }
+.hs-page .hs-brand-hero .hs-hero-art { max-width:420px; }
+@media(max-width:800px){ .hs-page .hs-brand-hero .hs-hero-art { max-width:220px; } }
