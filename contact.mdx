@@ -16,9 +16,15 @@ mode: custom
       ["Name","name","text"],
       ["Work email","email","email"],
       ["Company","company","text"]
-    ].map(v=><label key={v[1]} style={{display:"grid",gap:"6px",fontWeight:600}}>{v[0]}<input name={v[1]} type={v[2]} required style={{border:"1px solid #8888",borderRadius:"8px",padding:"12px",background:"transparent",color:"inherit"}} /></label>)}
-    <label style={{display:"grid",gap:"6px",fontWeight:600}}>How can we help?<textarea name="message" rows={5} required style={{border:"1px solid #8888",borderRadius:"8px",padding:"12px",background:"transparent",color:"inherit"}} /></label>
-    <button type="submit" style={{background:"#91F500",color:"#080808",borderRadius:"999px",padding:"14px 24px",fontWeight:800,cursor:"pointer"}}>Send message</button>
+    ].map(v=><label key={v[1]} style={{display:"grid",gap:"6px",fontWeight:600}}>{v[0]}<input name={v[1]} type={v[2]} required={v[1]!=="company"} style={{border:"1px solid #8888",borderRadius:"8px",padding:"12px",background:"transparent",color:"inherit"}} /></label>)}
+    <fieldset style={{border:0,padding:0,margin:0}}>
+      <legend style={{fontWeight:700,marginBottom:"12px"}}>What are you interested in? (Select all that apply)</legend>
+      <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(210px,1fr))",gap:"8px"}}>
+        {["AI Factory","Autonomous Sales Engineering","Software Factory","Forward-Deployed Engineering","Capital Investment","Acquisition or Strategic Partnership","Company Building","Something Else"].map(v=><label key={v} style={{display:"flex",alignItems:"center",gap:"10px",border:"1px solid #8888",borderRadius:"12px",padding:"12px",cursor:"pointer"}}><input type="checkbox" name={v} value="Interested" style={{accentColor:"#78B800",width:"18px",height:"18px"}} />{v}</label>)}
+      </div>
+    </fieldset>
+    <label style={{display:"grid",gap:"6px",fontWeight:600}}>Anything else? (Optional)<textarea name="message" rows={4} style={{border:"1px solid #8888",borderRadius:"8px",padding:"12px",background:"transparent",color:"inherit"}} /></label>
+    <button type="submit" style={{background:"#91F500",color:"#080808",borderRadius:"999px",padding:"14px 24px",fontWeight:800,cursor:"pointer"}}>Let’s connect →</button>
   </form>
   <p style={{marginTop:"24px"}}>Prefer email? <a href="mailto:joe@healthstack.co">joe@healthstack.co</a></p>
   <p style={{fontSize:"13px",opacity:.7}}>Please do not include patient information, confidential health records or other sensitive data. Form submissions are processed by FormSubmit.</p>
