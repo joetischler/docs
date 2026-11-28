@@ -1,0 +1,25 @@
+---
+title: Contact
+description: Partner with Healthstack.
+mode: custom
+---
+
+<div style={{maxWidth:"720px",margin:"auto",padding:"48px 24px 80px"}}>
+  <p style={{color:"#78B800",fontWeight:800,letterSpacing:".14em"}}>HEALTHSTACK / CONTACT</p>
+  <h1 style={{fontSize:"clamp(44px,8vw,76px)",lineHeight:1,letterSpacing:"-.05em"}}>Let's build something.</h1>
+  <p style={{fontSize:"20px"}}>Tell us about your company and what you're looking to accomplish.</p>
+  <form action="https://formsubmit.co/joe@healthstack.co" method="POST" style={{display:"grid",gap:"16px",marginTop:"32px"}}>
+    <input type="hidden" name="_subject" value="New Healthstack inquiry" />
+    <input type="hidden" name="_template" value="table" />
+    <input type="text" name="_honey" style={{display:"none"}} tabIndex={-1} autoComplete="off" />
+    {[
+      ["Name","name","text"],
+      ["Work email","email","email"],
+      ["Company","company","text"]
+    ].map(v=><label key={v[1]} style={{display:"grid",gap:"6px",fontWeight:600}}>{v[0]}<input name={v[1]} type={v[2]} required style={{border:"1px solid #8888",borderRadius:"8px",padding:"12px",background:"transparent",color:"inherit"}} /></label>)}
+    <label style={{display:"grid",gap:"6px",fontWeight:600}}>How can we help?<textarea name="message" rows={5} required style={{border:"1px solid #8888",borderRadius:"8px",padding:"12px",background:"transparent",color:"inherit"}} /></label>
+    <button type="submit" style={{background:"#91F500",color:"#080808",borderRadius:"999px",padding:"14px 24px",fontWeight:800,cursor:"pointer"}}>Send message</button>
+  </form>
+  <p style={{marginTop:"24px"}}>Prefer email? <a href="mailto:joe@healthstack.co">joe@healthstack.co</a></p>
+  <p style={{fontSize:"13px",opacity:.7}}>Please do not include patient information, confidential health records or other sensitive data. Form submissions are processed by FormSubmit.</p>
+</div>
