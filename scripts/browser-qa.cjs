@@ -30,6 +30,19 @@ async function checkContact(page) {
   assert.ok(await page.locator('.hs-page a[href="mailto:joe@healthstack.co"]:visible').count(), 'Missing visible email fallback');
 }
 
+async function checkHeroMotion(page) {
+  const artwork = page.getByRole('slider', { name: 'Rotate the architectural H' });
+  await artwork.waitFor({ timeout: 10000 });
+  await artwork.press('ArrowRight');
+  assert.ok(Number(await artwork.getAttribute('aria-valuenow')) > 0, 'Artwork must turn from the keyboard');
+  await artwork.press('Home');
+  assert.equal(await artwork.getAttribute('aria-valuenow'), '0');
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+  await artwork.waitFor({ state: 'detached', timeout: 5000 });
+  assert.equal(await page.locator('.hs-hero-art').evaluate(img => getComputedStyle(img).opacity), '1');
+  await page.emulateMedia({ reducedMotion: 'no-preference' });
+}
+
 async function run() {
   await mkdir('screenshots', { recursive: true });
   const browser = await chromium.launch({ headless: true });
@@ -63,6 +76,7 @@ async function run() {
 
             const prefix = colorScheme === 'dark' ? `${width}-dark` : width;
             await page.screenshot({ path: `screenshots/${prefix}-${name}.png`, fullPage: true });
+            if (route === '/' && colorScheme === 'light') await checkHeroMotion(page);
             if (route === '/contact') await checkContact(page);
           } catch (error) {
             failures.push(`${width} ${colorScheme} ${route}: ${error.message}`);
