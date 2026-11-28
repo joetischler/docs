@@ -33,8 +33,14 @@ async function checkContact(page) {
 async function checkHeroMotion(page) {
   const artwork = page.getByRole('slider', { name: 'Rotate the architectural H' });
   await artwork.waitFor({ timeout: 10000 });
+  assert.equal(await artwork.getByRole('button', { name: 'Expand image' }).count(), 0);
   await artwork.press('ArrowRight');
   assert.ok(Number(await artwork.getAttribute('aria-valuenow')) > 0, 'Artwork must turn from the keyboard');
+  const pixels = await artwork.locator('canvas').evaluate(canvas => {
+    const middle = Math.floor(canvas.width / 2);
+    return Array.from(canvas.getContext('2d').getImageData(middle, middle, 1, 1).data);
+  });
+  assert.ok(pixels[1] > 140 && pixels[3] === 255, 'The moving artwork must render the lime center');
   await artwork.press('Home');
   assert.equal(await artwork.getAttribute('aria-valuenow'), '0');
   await page.emulateMedia({ reducedMotion: 'reduce' });
