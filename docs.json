@@ -7,7 +7,7 @@
     "light": "#A3FF00",
     "dark": "#527D00"
   },
-  "favicon": "/healthstack-icon.svg",
+  "favicon": "/logo/modular-icon.svg",
   "navigation": {
     "groups": [
       {
@@ -23,8 +23,8 @@
     ]
   },
   "logo": {
-    "light": "/logo/healthstack-light.svg",
-    "dark": "/logo/healthstack-dark.svg"
+    "light": "/logo/modular-light.svg",
+    "dark": "/logo/modular-dark.svg"
   },
   "description": "Healthstack — Invest. Build. Transform.",
   "seo": {
