@@ -8,9 +8,10 @@ mode: custom
   <p style={{color:"#78B800",fontWeight:800,letterSpacing:".14em"}}>HEALTHSTACK / CONTACT</p>
   <h1 style={{fontSize:"clamp(44px,8vw,76px)",lineHeight:1,letterSpacing:"-.05em"}}>Let's build something.</h1>
   <p style={{fontSize:"20px"}}>Tell us about your company and what you're looking to accomplish.</p>
-  <form action="https://formsubmit.co/joe@healthstack.co" method="POST" style={{display:"grid",gap:"16px",marginTop:"32px"}}>
+  <form action="https://formsubmit.co/joe@healthstack.co" method="POST" target="_blank" style={{display:"grid",gap:"16px",marginTop:"32px"}}>
     <input type="hidden" name="_subject" value="New Healthstack inquiry" />
     <input type="hidden" name="_template" value="table" />
+    <input type="hidden" name="_next" value="https://healthstack.co/contact" />
     <input type="text" name="_honey" style={{display:"none"}} tabIndex={-1} autoComplete="off" />
     {[
       ["Name","name","text"],
@@ -26,6 +27,6 @@ mode: custom
     <label style={{display:"grid",gap:"6px",fontWeight:600}}>Anything else? (Optional)<textarea name="message" rows={4} style={{border:"1px solid #8888",borderRadius:"8px",padding:"12px",background:"transparent",color:"inherit"}} /></label>
     <button type="submit" style={{background:"#91F500",color:"#080808",borderRadius:"999px",padding:"14px 24px",fontWeight:800,cursor:"pointer"}}>Let’s connect →</button>
   </form>
-  <p style={{marginTop:"24px"}}>Prefer email? <a href="mailto:joe@healthstack.co">joe@healthstack.co</a></p>
+  <p style={{marginTop:"24px"}}>If the form does not open a confirmation page, email us directly: <a href="mailto:joe@healthstack.co">joe@healthstack.co</a></p>
   <p style={{fontSize:"13px",opacity:.7}}>Please do not include patient information, confidential health records or other sensitive data. Form submissions are processed by FormSubmit.</p>
 </div>
