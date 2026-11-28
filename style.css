@@ -87,65 +87,22 @@
   max-width:420px;
   margin:auto;
   aspect-ratio:1;
-  container-type:inline-size;
 }
-.hs-h-interactive { cursor:grab; touch-action:pan-y pinch-zoom; user-select:none; }
+.hs-h-interactive { cursor:grab; touch-action:pan-y pinch-zoom; user-select:none; -webkit-tap-highlight-color:transparent; }
 .hs-h-interactive:focus-visible { outline:2px solid #91f500; outline-offset:4px; }
 .hs-h-dragging { cursor:grabbing; }
-.hs-h-interactive .hs-hero-art { transition:opacity .18s ease; }
 .hs-h-scene {
   position:absolute;
   inset:0;
-  opacity:0;
+  width:100%;
+  height:100%;
+  opacity:var(--hero-motion-blend, 0);
+  background:#080808;
   pointer-events:none;
-  perspective:140cqw;
-  transition:opacity .18s ease;
 }
-.hs-h-turned .hs-hero-art { opacity:0; }
-.hs-h-turned .hs-h-scene { opacity:1; }
-.hs-h-rig {
-  position:absolute;
-  inset:0;
-  transform-style:preserve-3d;
-  transform:scale(.94) rotateX(-8deg) rotateY(var(--yaw, -9deg));
-}
-.hs-h-cube {
-  --edge:21cqw;
-  --depth:10.5cqw;
-  --surface:url('/images/architectural-graphite.webp');
-  --surface-color:#414141;
-  position:absolute;
-  top:50%;
-  left:50%;
-  width:0;
-  height:0;
-  transform-style:preserve-3d;
-  transform:translate3d(calc(var(--column) * 26.5cqw), calc(var(--row) * 26.5cqw), 0);
-}
-.hs-h-cube.hs-h-lime {
-  --surface:url('/images/architectural-lime.webp');
-  --surface-color:#91f500;
-}
-.hs-h-face {
-  position:absolute;
-  left:calc(-1 * var(--depth));
-  top:calc(-1 * var(--depth));
-  width:var(--edge);
-  height:var(--edge);
-  background:linear-gradient(var(--shade, transparent),var(--shade, transparent)), var(--surface) center/cover var(--surface-color);
-  box-shadow:inset 0 0 0 1px #fff2;
-  backface-visibility:hidden;
-}
-.hs-h-front { transform:translateZ(var(--depth)); }
-.hs-h-right { transform:rotateY(90deg) translateZ(var(--depth)); --shade:#0005; }
-.hs-h-back { transform:rotateY(180deg) translateZ(var(--depth)); --shade:#0002; }
-.hs-h-left { transform:rotateY(-90deg) translateZ(var(--depth)); --shade:#0006; }
-.hs-h-top { transform:rotateX(90deg) translateZ(var(--depth)); --shade:#fff3; }
-.hs-h-bottom { transform:rotateX(-90deg) translateZ(var(--depth)); --shade:#0008; }
 @media(max-width:800px) {
   .hs-page .hs-hero-sculpture { max-width:220px; }
 }
 @media(prefers-reduced-motion:reduce) {
   .hs-h-scene { display:none; }
-  .hs-h-turned .hs-hero-art { opacity:1; }
 }
