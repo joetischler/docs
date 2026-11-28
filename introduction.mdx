@@ -1,11 +1,12 @@
 ---
 title: Healthstack
 description: "The official home of Healthstack."
-mode: wide
+mode: custom
 ---
 
-<div style={{textAlign: "center", padding: "64px 16px"}}>
-  <img src="/healthstack-icon.svg" alt="Healthstack" style={{width: "112px", margin: "0 auto 32px"}} />
-  <h1 style={{fontSize: "clamp(36px, 7vw, 80px)", fontWeight: 900, letterSpacing: "-0.05em"}}>Healthstack.</h1>
-  <p style={{fontSize: "20px", opacity: 0.75}}>Coming soon.</p>
+<div style={{display:"flex",flexDirection:"column",alignItems:"center",justifyContent:"center",minHeight:"65vh",padding:"48px 24px",gap:"32px"}}>
+  <img src="/healthstack-icon.svg" alt="Healthstack icon" style={{width:"112px",height:"112px",objectFit:"contain",aspectRatio:"1 / 1"}} />
+  <img className="block dark:hidden" src="/logo/healthstack-light.svg" alt="Healthstack" style={{width:"100%",maxWidth:"640px",height:"auto",objectFit:"contain"}} />
+  <img className="hidden dark:block" src="/logo/healthstack-dark.svg" alt="Healthstack" style={{width:"100%",maxWidth:"640px",height:"auto",objectFit:"contain"}} />
+  <p style={{fontSize:"18px",opacity:0.65}}>Coming soon.</p>
 </div>
