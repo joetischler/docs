@@ -4,37 +4,39 @@ description: "We invest in, build and transform businesses for the AI-native eco
 mode: custom
 ---
 
+import FounderCompanies from "/snippets/founder-companies.mdx";
+
 <div className="hs-page" style={{maxWidth:"1180px",margin:"auto",padding:"32px 24px 80px"}}>
   <div className="hs-hero hs-dark hs-brand-hero" style={{padding:"clamp(28px,5vw,64px)",background:"#080808",color:"#ffffff"}}>
-    <div>
+    <div className="hs-hero-copy">
     <p className="hs-kicker" style={{fontWeight:800,letterSpacing:".14em"}}>HEALTHSTACK / INVEST. BUILD. TRANSFORM.</p>
     <h1 style={{fontSize:"clamp(48px,9vw,104px)",lineHeight:1,letterSpacing:"-.065em",fontWeight:800}}>Invest. Build. <span style={{color:"#91F500"}}>Transform.</span></h1>
     <p style={{fontSize:"24px",maxWidth:"760px",lineHeight:1.5}}>An operating and investment firm for the AI-native economy. We deploy capital, build companies and transform how businesses operate.</p>
-    <a className="hs-button" href="/services" style={{display:"inline-block",background:"#91F500",color:"#080808",padding:"16px 26px",borderRadius:"40px",fontWeight:800}}>Transform your business →</a>
-    <a className="hs-secondary" href="/ventures" style={{margin:"12px 0 0"}}>Explore ventures →</a>
+    <div className="hs-hero-actions">
+      <a className="hs-button" href="/services">Transform your business →</a>
+      <a className="hs-secondary" href="/ventures">Explore ventures →</a>
     </div>
-    <img className="hs-hero-art" src="/logo/architectural-stack.svg" alt="" />
+    </div>
+    <img className="hs-hero-art" src="/images/architectural-h.webp" srcSet="/images/architectural-h-small.webp 440w, /images/architectural-h.webp 840w" sizes="(max-width: 800px) 220px, 420px" width={840} height={840} fetchPriority="high" alt="" />
   </div>
   <section style={{borderTop:"1px solid #8885",padding:"48px 0"}}><p className="hs-kicker">OUR THESIS</p><h2 style={{fontSize:"clamp(32px,5vw,56px)",letterSpacing:"-.04em"}}>AI changes the economics of companies.</h2><p style={{fontSize:"20px",maxWidth:"760px"}}>We pursue that opportunity through ownership, company creation and hands-on operational transformation. Three ways to execute one thesis.</p><a href="/ventures">Explore our investment approach →</a></section>
   <div style={{borderTop:"1px solid #8885",padding:"48px 0"}}>
     <p style={{fontWeight:700,letterSpacing:".12em"}}>OUR TRACK RECORD</p>
     <h2 style={{fontSize:"36px",letterSpacing:"-.04em"}}>Built on experience. Backed by conviction.</h2>
     <p>Companies our founder has founded, built, led or invested in.</p>
-    <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(150px,1fr))",gap:"28px",padding:"32px 0"}}>
-      {["Artera","SteadyMD","Bland","Paytient","Rezilient Health","(catch) health"].map(name=><div key={name} style={{fontSize:"24px",fontWeight:800,letterSpacing:"-.04em",textAlign:"center"}}>{name}</div>)}
-    </div>
+    <FounderCompanies />
   </div>
-  <div id="factories" className="hs-dark" style={{background:"#101210",color:"#fff",borderRadius:"24px",padding:"clamp(24px,5vw,64px)"}}>
+  <div id="factories" className="hs-dark" style={{background:"#101010",color:"#fff",borderRadius:"24px",padding:"clamp(24px,5vw,64px)"}}>
     <p style={{color:"#91F500",fontWeight:700,letterSpacing:".12em"}}>SERVICES / AI FACTORIES</p>
     <h2 style={{fontSize:"clamp(36px,6vw,72px)",lineHeight:1.05,letterSpacing:"-.05em"}}>Your company was built for a different era.</h2>
     <p style={{fontSize:"24px",color:"#91F500",fontWeight:700}}>Rebuild it around AI.</p>
     <p style={{fontSize:"19px",maxWidth:"740px"}}>We build an intelligent operating system around your product, codifying SOPs, orchestrating specialized agents and connecting sales, engineering and delivery with shared context, automated validation and human oversight.</p>
     <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(220px,1fr))",gap:"16px",marginTop:"36px"}}>
       {[
-        ["01 / SELL","Sales Factory","Sell what works. Not what might. Turn customer intent into validated, working product experiences. Target a 24-hour proof of capability and shorter enterprise sales cycles."],
+        ["01 / SELL","Sales Factory","Sell what works. Not what might. Turn customer intent into validated, working product experiences. Illustrative target: a 24-hour proof of capability and a shorter enterprise sales cycle."],
         ["02 / BUILD","Software Factory","Reengineer the SDLC around parallel agent execution, automated testing and continuous shipping. Empower every function to contribute to the product."],
         ["03 / DELIVER","Delivery Factory","Scale forward-deployed engineering with agents that configure, integrate, test and deploy customer solutions. Reduce manual handoffs and implementation risk."]
-      ].map(v=><div key={v[0]} style={{background:"#202420",borderRadius:"4px",padding:"24px"}}><p style={{color:"#91F500",fontSize:"12px",fontWeight:700}}>{v[0]}</p><h3 style={{fontSize:"28px",color:"#fff"}}>{v[1]}</h3><p style={{color:"#f5f7f4"}}>{v[2]}</p></div>)}
+      ].map(v=><div key={v[0]} style={{background:"#232323",borderRadius:"4px",padding:"24px"}}><p style={{color:"#91F500",fontSize:"12px",fontWeight:700}}>{v[0]}</p><h3 style={{fontSize:"28px",color:"#fff"}}>{v[1]}</h3><p style={{color:"#f5f7f4"}}>{v[2]}</p></div>)}
     </div>
     <p style={{marginTop:"28px",border:"1px solid #91F500",borderRadius:"4px",padding:"20px",color:"#91F500",fontWeight:700}}>One operating system. Product intelligence · SOPs · Agent orchestration · Validation · Governance.</p>
   </div>
