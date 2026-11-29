@@ -122,3 +122,5 @@
 .hs-page { --hs-inset:clamp(20px,5vw,64px); }
 .hs-page > .hs-brand-hero,.hs-page > .hs-dark,.hs-page > .hs-lime { padding-left:var(--hs-inset)!important; padding-right:var(--hs-inset)!important; }
 .hs-page:has(> .hs-brand-hero, > .hs-dark, > .hs-lime) > :not(.hs-brand-hero):not(.hs-dark):not(.hs-lime) { margin-left:var(--hs-inset); margin-right:var(--hs-inset); }
+/* Track-record logos are attribution, not links: no zoom, no pointer. */
+.hs-company-grid img,.hs-company-grid button { pointer-events:none; cursor:default; }
