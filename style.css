@@ -106,3 +106,13 @@
 @media(prefers-reduced-motion:reduce) {
   .hs-h-scene { display:none; }
 }
+
+/* Marketing-site chrome: this is a five-page firm site, not docs.
+   Hide doc search, the mobile breadcrumb/sidebar toggle (the ⋮ menu already
+   carries Services, Ventures, About and Contact) and make the Contact button the
+   same lime as every other primary action. Selectors are Mintlify's documented
+   identifiers (mintlify.com/docs/customize/custom-scripts). */
+#search-bar-entry,#search-bar-entry-mobile,#assistant-entry,#assistant-entry-mobile { display:none!important; }
+#navbar button:has(use[href$="-Menu"]) { display:none!important; }
+#topbar-cta-button,#topbar-cta-button > *,#topbar-cta-button a,#topbar-cta-button span { background:#91f500!important; color:#080808!important; }
+#topbar-cta-button svg { color:#080808!important; stroke:#080808!important; }
