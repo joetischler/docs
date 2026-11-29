@@ -3,14 +3,15 @@
   "theme": "mint",
   "name": "Healthstack",
   "appearance": {
-    "default": "dark"
+    "default": "light",
+    "strict": true
   },
   "colors": {
-    "primary": "#78B800",
-    "light": "#A3FF00",
-    "dark": "#527D00"
+    "primary": "#141414",
+    "light": "#EDEAE2",
+    "dark": "#141414"
   },
-  "favicon": "/logo/modular-icon.svg",
+  "favicon": "/logo/proof-icon.svg",
   "navigation": {
     "groups": [
       {
@@ -26,10 +27,10 @@
     ]
   },
   "logo": {
-    "light": "/logo/modular-light.svg",
-    "dark": "/logo/modular-dark.svg"
+    "light": "/logo/proof-light.svg",
+    "dark": "/logo/proof-light.svg"
   },
-  "description": "Healthstack — An operating and investment firm for the AI-native economy.",
+  "description": "Healthstack \u2014 An operating and investment firm for the AI-native economy.",
   "seo": {
     "metatags": {
       "og:site_name": "Healthstack",
@@ -57,6 +58,21 @@
       "type": "button",
       "label": "Contact",
       "href": "/contact"
+    }
+  },
+  "background": {
+    "color": {
+      "light": "#F1EEE6",
+      "dark": "#151513"
+    }
+  },
+  "fonts": {
+    "heading": {
+      "family": "Crimson Text",
+      "weight": 600
+    },
+    "body": {
+      "family": "DM Sans"
     }
   }
 }
