@@ -116,3 +116,26 @@
 #navbar button:has(use[href$="-Menu"]) { display:none!important; }
 #topbar-cta-button,#topbar-cta-button > *,#topbar-cta-button a,#topbar-cta-button span { background:#91f500!important; color:#080808!important; }
 #topbar-cta-button svg { color:#080808!important; stroke:#080808!important; }
+
+/* ---- PROOF IDENTITY (preview branch only) ----
+   Paper, ink, one vermilion reserved for the mark's crossbar. Crimson Text heads, DM Sans text. */
+.hs-page { --hs-paper:#F1EEE6; --hs-panel:#F8F6F0; --hs-card:#F8F6F0; --hs-ink:#141414; --hs-muted:#6E695E; --hs-line:#D3CDBF; --hs-accent:#141414; --hs-field:#F8F6F0; color:var(--hs-ink); }
+.hs-page h1,.hs-page h2,.hs-page h3 { font-family:"Crimson Text",Georgia,serif!important; font-weight:600!important; letter-spacing:-.01em!important; line-height:1.06!important; }
+.hs-page .hs-kicker { color:var(--hs-muted)!important; }
+.hs-page .hs-dark,.hs-page .hs-lime { color:var(--hs-ink)!important; --hs-accent:#141414; --hs-muted:#6E695E; }
+.hs-page .hs-dark p,.hs-page .hs-dark h2,.hs-page .hs-dark h3 { color:var(--hs-ink)!important; }
+.hs-page .hs-brand-hero { background:transparent!important; color:var(--hs-ink)!important; padding:24px 0 48px!important; border-bottom:1px solid var(--hs-ink); }
+.hs-page .hs-brand-hero .hs-kicker { color:var(--hs-muted)!important; }
+.hs-page .hs-proof-mark { width:100%; max-width:340px; aspect-ratio:1; margin:auto; color:var(--hs-ink); }
+@media(max-width:800px){ .hs-page .hs-proof-mark { max-width:150px; } }
+.hs-page .hs-button,.hs-page .hs-button:hover { background:var(--hs-ink)!important; color:var(--hs-paper)!important; border-radius:3px!important; }
+.hs-page .hs-secondary { border-color:var(--hs-ink)!important; color:var(--hs-ink)!important; border-radius:3px!important; }
+.hs-page a { color:var(--hs-ink); }
+.hs-page a:focus-visible,.hs-page button:focus-visible,.hs-page input:focus-visible,.hs-page textarea:focus-visible { outline-color:#E2431B!important; }
+.hs-company-grid > div { background:var(--hs-panel,#F8F6F0); border-color:#D3CDBF; }
+.hs-company-grid .hs-company-inverse { background:#232323; }
+.hs-page .hs-interest:has(input:checked) { background:#141414!important; color:#F1EEE6!important; border-color:#141414!important; }
+.hs-page .hs-interest input { accent-color:#141414; }
+#topbar-cta-button,#topbar-cta-button > *,#topbar-cta-button a,#topbar-cta-button span { background:#141414!important; color:#F1EEE6!important; }
+#topbar-cta-button svg { color:#F1EEE6!important; stroke:#F1EEE6!important; }
+.hs-page .hs-brand-hero { border:0!important; border-bottom:1px solid var(--hs-ink)!important; border-radius:0!important; }

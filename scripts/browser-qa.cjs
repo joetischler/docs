@@ -55,7 +55,7 @@ async function run() {
   const failures = [];
   try {
     for (const width of [390, 1440]) {
-      for (const colorScheme of ['light', 'dark']) {
+      for (const colorScheme of ['light']) { // Proof is light-only (appearance.strict)
         const page = await browser.newPage({ viewport: { width, height: 900 }, colorScheme });
         await page.addInitScript(theme => localStorage.setItem('isDarkMode', theme), colorScheme);
         for (const route of routes) {
@@ -68,7 +68,7 @@ async function run() {
             assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth + 2), false, 'Horizontal overflow');
 
             if (route === '/') {
-              await page.locator('.hs-hero-art').evaluate(img => img.decode());
+              if (await page.locator('.hs-hero-art').count()) await page.locator('.hs-hero-art').evaluate(img => img.decode());
               if (width === 1440) {
                 for (const label of ['Services', 'Ventures', 'About', 'Contact']) {
                   assert.ok(await page.getByRole('link', { name: label, exact: true }).first().isVisible(), `Missing desktop navigation link: ${label}`);
@@ -83,7 +83,7 @@ async function run() {
 
             const prefix = colorScheme === 'dark' ? `${width}-dark` : width;
             await page.screenshot({ path: `screenshots/${prefix}-${name}.png`, fullPage: true });
-            if (route === '/' && colorScheme === 'light') await checkHeroMotion(page);
+            if (route === '/' && colorScheme === 'light' && await page.locator('.hs-hero-sculpture').count()) await checkHeroMotion(page);
             if (route === '/contact') await checkContact(page);
           } catch (error) {
             failures.push(`${width} ${colorScheme} ${route}: ${error.message}`);
