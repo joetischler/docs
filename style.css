@@ -106,3 +106,21 @@
 @media(prefers-reduced-motion:reduce) {
   .hs-h-scene { display:none; }
 }
+
+/* Marketing-site chrome: this is a five-page firm site, not docs.
+   Hide doc search, the mobile breadcrumb/sidebar toggle (the ⋮ menu already
+   carries Services, Ventures, About and Contact) and make the Contact button the
+   same lime as every other primary action. Selectors are Mintlify's documented
+   identifiers (mintlify.com/docs/customize/custom-scripts). */
+#search-bar-entry,#search-bar-entry-mobile,#assistant-entry,#assistant-entry-mobile { display:none!important; }
+#navbar button:has(use[href$="-Menu"]) { display:none!important; }
+#topbar-cta-button,#topbar-cta-button > *,#topbar-cta-button a,#topbar-cta-button span { background:#91f500!important; color:#080808!important; }
+#topbar-cta-button svg { color:#080808!important; stroke:#080808!important; }
+
+/* One left edge. Boxed bands (hero, AI Factories, operating economics, dark panels)
+   and open sections share a single inset, so text lines up down the page. */
+.hs-page { --hs-inset:clamp(20px,5vw,64px); }
+.hs-page > .hs-brand-hero,.hs-page > .hs-dark,.hs-page > .hs-lime { padding-left:var(--hs-inset)!important; padding-right:var(--hs-inset)!important; }
+.hs-page:has(> .hs-brand-hero, > .hs-dark, > .hs-lime) > :not(.hs-brand-hero):not(.hs-dark):not(.hs-lime) { margin-left:var(--hs-inset); margin-right:var(--hs-inset); }
+/* Track-record logos are attribution, not links: no zoom, no pointer. */
+.hs-company-grid img,.hs-company-grid button { pointer-events:none; cursor:default; }
